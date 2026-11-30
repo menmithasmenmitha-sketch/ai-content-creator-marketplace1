@@ -1,0 +1,6 @@
+{
+  "name": "AI Content Creator Marketplace",
+  "description": "An AI-powered digital marketplace connecting brands and businesses with verified independent content creators through weighted AI matching, an AI Content Studio, and milestone-based collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
